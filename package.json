@@ -30,6 +30,6 @@
     "@tsconfig/svelte": "^5.0.5",
     "svelte-check": "^4.3.1",
     "typescript": "^5.9.2",
-    "vite": "^7.1.4"
+    "vite": "^7.1.11"
   }
 }
